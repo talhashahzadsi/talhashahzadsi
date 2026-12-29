@@ -1,0 +1,1 @@
+The lake is a photo by [Phil McCready on Unsplash](https://unsplash.com/photos/body-of-water-near-mountain-during-daytime-PG5P8yTV0pY), toned and combined with new artwork, under the [Unsplash License](https://unsplash.com/license). The lettering is Cormorant Garamond (SIL Open Font License).
